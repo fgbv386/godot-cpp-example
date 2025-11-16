@@ -1,0 +1,55 @@
+<class name="Example" inherits="Node" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/godotengine/godot/master/classes/class.xsd">
+	<brief_description>
+		This is an example class. It does nothing useful.
+	</brief_description>
+	<description>
+		extends: [Node]
+		This is an example class. It does nothing useful. It's just an example.
+		[codeblocks]
+		[gdscript]
+
+		$Example.example_method()
+		
+		[/gdscript]
+		[/codeblocks]
+
+	</description>
+	<tutorials>
+	</tutorials>
+	<methods>
+		<method name="example_method">
+			<return type="void"	/>
+			<description>
+				This is an example method. It lets count+=1 and emits a signal named "example_signal".
+			</description>
+		</method>
+	</methods>
+	<members>
+		<member name="count" type="int" setter="set_count" getter="get_count" default="0">
+			count variable
+		</member>
+		<member name="flag" type="int" setter="set_flag" getter="get_flag" enum="Example.Flag" default="Example.FLAG_A">
+			flag variable
+		</member>
+	</members>
+	<signals>
+		<signal name="example_signal">
+			<description>
+				This is an example signal. It is emitted when the example_method is called.
+				[b]Note:[/b] Test note.
+			</description>
+		</signal>
+	</signals>
+	<constants>
+		<constant name="FLAG_A" value="1">
+			This is an example constant.
+		</constant>
+		<constant name="FLAG_B" value="2">
+			This is an example constant.
+		</constant>
+		<constant name="FLAG_C" value="3">
+			This is an example constant.
+		</constant>
+	</constants>
+	
+</class>
